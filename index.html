@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Micro Project Report Maker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Micro Project Report Maker</h1>
+  <p>Fill the form, then print to PDF or download for Word. Your draft stays on your device.</p>
+</header>
+<main>
+  <form id="form">
+    <label>College name <input name="college"></label>
+    <label>Department <input name="department"></label>
+    <label>Project title <input name="title"></label>
+    <label>Subject <input name="subject"></label>
+    <label>Academic year <input name="year" placeholder="2026-27"></label>
+    <label>Guide / teacher <input name="guide"></label>
+    <label>Team members (one per line: Name, Roll No) <textarea name="members" rows="4"></textarea></label>
+    <div id="sections"></div>
+    <div class="buttons">
+      <button type="button" id="print">Print / Save PDF</button>
+      <button type="button" id="word">Download Word</button>
+      <button type="button" id="clear">Clear</button>
+      <button type="button" id="check">Check before submit</button>
+      <button type="button" id="viva">Practise viva</button>
+      <button type="button" id="share">Save team file</button>
+      <button type="button" id="merge">Add teammate's file</button>
+      <input type="file" id="file" accept=".json" hidden>
+    </div>
+    <div id="result" aria-live="polite"></div>
+  </form>
+  <article id="preview" aria-label="Report preview"></article>
+</main>
+<script src="report.js"></script>
+<script src="tools.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
